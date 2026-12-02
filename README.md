@@ -2,7 +2,7 @@
 
 Situs resmi Kaum Tepi (@kaumtepi), media kecil tentang budaya baca. dari tepi kami bermula.
 
-Situs statis satu halaman, tanpa build step, dirancang untuk **Cloudflare Pages** (gratis). Pages Functions dipakai untuk dua hal yang tidak bisa dilakukan file statis: negosiasi Markdown untuk agen AI dan server MCP.
+Situs statis satu halaman, tanpa build step, dideploy ke **Cloudflare Workers** (gratis). Kode Worker kecil dipakai untuk dua hal yang tidak bisa dilakukan file statis: negosiasi Markdown untuk agen AI dan server MCP.
 
 ## Struktur
 
@@ -23,23 +23,27 @@ public/                      # semua file yang disajikan
   og-image.jpg, favicon.svg, icon-*.png, site.webmanifest, 404.html
   img/                       # aset Instagram yang dipakai ulang
 functions/
-  _middleware.js             # Accept: text/markdown -> /index.md
+  _middleware.js             # Accept: text/markdown -> /index.md (dipakai Worker dan Pages)
   mcp.js                     # server MCP di /mcp (streamable HTTP, baca-saja)
-wrangler.toml
+src/worker.js                # entry point Worker
+wrangler.toml                # konfigurasi Worker + static assets
 ```
 
-## Deploy ke Cloudflare Pages (domain kaumtepi.work)
+## Deploy ke Cloudflare Workers (domain kaumtepi.work)
 
-1. Cloudflare dashboard > Workers & Pages > Create > Pages > Connect to Git, pilih repo `Lavaruz/kaumtepi`, branch `main`.
-2. Framework preset: **None**. Build command: kosongkan. Build output directory: `public`. Save and Deploy.
-3. Tambahkan domain `kaumtepi.work` ke Cloudflare (Add a site, paket Free), lalu ganti nameserver di registrar domain ke nameserver Cloudflare.
-4. Di project Pages: Custom domains > Set up a custom domain > `kaumtepi.work`. Ulangi untuk `www.kaumtepi.work`.
-5. Arahkan `www` ke domain utama: Rules > Redirect Rules, `www.kaumtepi.work/*` ke `https://kaumtepi.work/${1}` (301).
-6. Tes: buka situs, lalu `curl -H "Accept: text/markdown" https://kaumtepi.work/` harus mengembalikan Markdown.
-7. Daftarkan ke Google Search Console dan kirim `https://kaumtepi.work/sitemap.xml`.
-8. Cek skor di https://isitagentready.com/ dengan `kaumtepi.work`.
+Repo ini siap untuk Cloudflare Workers (static assets + `src/worker.js`). Pengaturan ada di `wrangler.toml`, jadi tidak perlu isi apa pun di dashboard selain menghubungkan repo.
 
-Tes lokal: `npx wrangler pages dev public`.
+1. Cloudflare dashboard > Workers & Pages > Create > Import a repository, pilih `Lavaruz/kaumtepi`.
+2. Build command: kosongkan. Deploy command: `npx wrangler deploy` (bawaan). Root directory: `/`.
+3. Setelah deploy berhasil, buka Worker `kaumtepi` > Settings > Domains & Routes > Add > Custom domain: `kaumtepi.work`. Ulangi untuk `www.kaumtepi.work`. Domain harus sudah ada di akun Cloudflare yang sama (nameserver sudah diarahkan ke Cloudflare).
+4. Arahkan `www` ke domain utama: Rules > Redirect Rules, `www.kaumtepi.work/*` ke `https://kaumtepi.work/${1}` (301).
+5. Tes: `curl -H "Accept: text/markdown" https://kaumtepi.work/` harus mengembalikan Markdown.
+6. Google Search Console: tambahkan domain dan kirim `https://kaumtepi.work/sitemap.xml`.
+7. Cek skor di https://isitagentready.com/.
+
+Tes lokal: `npx wrangler dev`.
+
+Folder `functions/` juga membuat repo ini tetap bisa dipakai di Cloudflare Pages (build output `public`) kalau suatu saat pindah.
 
 Kalau `SKILL.md` berubah, hitung ulang digest di `public/.well-known/agent-skills/index.json`:
 
