@@ -1,0 +1,23 @@
+# Kaum Tepi
+
+> Kaum Tepi (@kaumtepi) adalah media kecil berbahasa Indonesia tentang budaya baca: catatan, panduan membaca, rak kiriman pembaca, profil toko buku independen, humor pembaca, dan sesekali aksesori baca rilisan terbatas. Slogan: "dari tepi kami bermula." Tidak partisan; sikapnya literasi kritis.
+
+Situs ini satu halaman. Versi Markdown tersedia di /index.md, atau minta halaman mana pun dengan header `Accept: text/markdown`.
+
+## Halaman
+
+- [Beranda (Markdown)](https://kaumtepi.pages.dev/index.md): seluruh isi situs dalam Markdown
+- [Beranda (HTML)](https://kaumtepi.pages.dev/): halaman utama
+- [Instagram @kaumtepi](https://instagram.com/kaumtepi): tempat terbit utama
+
+## Data dan alat untuk agen
+
+- [Data situs (JSON)](https://kaumtepi.pages.dev/api/site.json): rubrik, cara kirim Rak Kalian, info Drop 01
+- [OpenAPI](https://kaumtepi.pages.dev/openapi.json): deskripsi API baca-saja
+- [Server MCP](https://kaumtepi.pages.dev/mcp): MCP streamable HTTP, tanpa autentikasi, alat baca-saja
+- [MCP Server Card](https://kaumtepi.pages.dev/.well-known/mcp/server-card.json)
+- [Agent Skills](https://kaumtepi.pages.dev/.well-known/agent-skills/index.json)
+
+## Optional
+
+- [llms-full.txt](https://kaumtepi.pages.dev/llms-full.txt): isi lengkap dalam satu berkas

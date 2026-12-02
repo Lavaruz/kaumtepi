@@ -1,0 +1,57 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Kaum Tepi API",
+    "version": "1.0.0",
+    "summary": "API baca-saja untuk isi situs Kaum Tepi.",
+    "description": "Data publik Kaum Tepi: rubrik, cara mengirim Rak Kalian, dan info Drop 01. Tanpa autentikasi. Juga tersedia sebagai server MCP di /mcp.",
+    "contact": {"name": "Kaum Tepi", "url": "https://instagram.com/kaumtepi"},
+    "license": {"name": "CC BY 4.0", "url": "https://creativecommons.org/licenses/by/4.0/"}
+  },
+  "servers": [{"url": "https://kaumtepi.pages.dev"}],
+  "paths": {
+    "/api/site.json": {
+      "get": {
+        "operationId": "getSite",
+        "summary": "Ambil seluruh data situs",
+        "responses": {
+          "200": {
+            "description": "Data situs Kaum Tepi",
+            "content": {"application/json": {"schema": {"$ref": "#/components/schemas/Site"}}}
+          }
+        }
+      }
+    },
+    "/index.md": {
+      "get": {
+        "operationId": "getPageMarkdown",
+        "summary": "Isi halaman utama dalam Markdown",
+        "responses": {"200": {"description": "Markdown", "content": {"text/markdown": {"schema": {"type": "string"}}}}}
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "Rubrik": {
+        "type": "object",
+        "required": ["nama", "deskripsi"],
+        "properties": {"nama": {"type": "string"}, "deskripsi": {"type": "string"}, "format": {"type": "string"}}
+      },
+      "Site": {
+        "type": "object",
+        "properties": {
+          "nama": {"type": "string"},
+          "handle": {"type": "string"},
+          "slogan": {"type": "string"},
+          "deskripsi": {"type": "string"},
+          "bahasa": {"type": "string"},
+          "situs": {"type": "string", "format": "uri"},
+          "instagram": {"type": "string", "format": "uri"},
+          "rubrik": {"type": "array", "items": {"$ref": "#/components/schemas/Rubrik"}},
+          "rak_kalian": {"type": "object", "properties": {"cara_kirim": {"type": "array", "items": {"type": "string"}}, "templat": {"type": "string"}}},
+          "drop_01": {"type": "object"}
+        }
+      }
+    }
+  }
+}
