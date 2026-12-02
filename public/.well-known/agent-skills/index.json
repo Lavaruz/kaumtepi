@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "kaumtepi",
+      "type": "skill-md",
+      "description": "Gunakan saat pengguna bertanya tentang Kaum Tepi (@kaumtepi), media budaya baca berbahasa Indonesia, rubriknya, cara mengirim Rak Kalian, atau Drop 01.",
+      "url": "/.well-known/agent-skills/kaumtepi/SKILL.md",
+      "digest": "sha256:729d5c9cbbd275df22b77a5f199e20f48242df647542889dc682c88dc8af6ee8"
+    }
+  ]
+}
