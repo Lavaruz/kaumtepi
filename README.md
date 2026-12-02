@@ -15,7 +15,7 @@ public/                      # semua file yang disajikan
   sitemap.xml
   _headers                   # header HTTP (Link, Content-Type, CORS, cache)
   openapi.json               # deskripsi API baca-saja
-  api/site.json              # data situs: rubrik, Rak Kalian, Drop 01
+  api/site.json              # data situs: rubrik, Rak Kalian, status barang
   .well-known/
     api-catalog              # RFC 9727
     mcp/server-card.json     # MCP Server Card
@@ -80,5 +80,5 @@ Meta title dan description, canonical, hreflang `id`, Open Graph dan Twitter car
 
 ## Catatan konten
 
-- Harga Drop 01 masih perkiraan.
+- Rubrik barang masih "segera"; belum ada harga di situs.
 - Gaya penulisan: tidak memakai em dash.

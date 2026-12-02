@@ -12,7 +12,7 @@ Situs ini satu halaman. Versi Markdown tersedia di /index.md, atau minta halaman
 
 ## Data dan alat untuk agen
 
-- [Data situs (JSON)](https://kaumtepi.work/api/site.json): rubrik, cara kirim Rak Kalian, info Drop 01
+- [Data situs (JSON)](https://kaumtepi.work/api/site.json): rubrik, cara kirim Rak Kalian, status rubrik barang
 - [OpenAPI](https://kaumtepi.work/openapi.json): deskripsi API baca-saja
 - [Server MCP](https://kaumtepi.work/mcp): MCP streamable HTTP, tanpa autentikasi, alat baca-saja
 - [MCP Server Card](https://kaumtepi.work/.well-known/mcp/server-card.json)

@@ -4,7 +4,7 @@
     "title": "Kaum Tepi API",
     "version": "1.0.0",
     "summary": "API baca-saja untuk isi situs Kaum Tepi.",
-    "description": "Data publik Kaum Tepi: rubrik, cara mengirim Rak Kalian, dan info Drop 01. Tanpa autentikasi. Juga tersedia sebagai server MCP di /mcp.",
+    "description": "Data publik Kaum Tepi: rubrik, cara mengirim Rak Kalian, dan status rubrik barang. Tanpa autentikasi. Juga tersedia sebagai server MCP di /mcp.",
     "contact": {"name": "Kaum Tepi", "url": "https://instagram.com/kaumtepi"},
     "license": {"name": "CC BY 4.0", "url": "https://creativecommons.org/licenses/by/4.0/"}
   },
@@ -49,7 +49,7 @@
           "instagram": {"type": "string", "format": "uri"},
           "rubrik": {"type": "array", "items": {"$ref": "#/components/schemas/Rubrik"}},
           "rak_kalian": {"type": "object", "properties": {"cara_kirim": {"type": "array", "items": {"type": "string"}}, "templat": {"type": "string"}}},
-          "drop_01": {"type": "object"}
+          "barang": {"type": "object"}
         }
       }
     }

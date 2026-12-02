@@ -3,7 +3,7 @@
   "name": "work.kaumtepi/site",
   "title": "Kaum Tepi",
   "version": "1.0.0",
-  "description": "Server MCP baca-saja untuk Kaum Tepi, media budaya baca berbahasa Indonesia: rubrik, templat Rak Kalian, info Drop 01, dan isi halaman dalam Markdown. Tanpa autentikasi.",
+  "description": "Server MCP baca-saja untuk Kaum Tepi, media budaya baca berbahasa Indonesia: rubrik, templat Rak Kalian, status rubrik barang, dan isi halaman dalam Markdown. Tanpa autentikasi.",
   "websiteUrl": "https://kaumtepi.work/",
   "repository": {"url": "https://github.com/Lavaruz/kaumtepi", "source": "github"},
   "icons": [{"src": "https://kaumtepi.work/apple-touch-icon.png", "mimeType": "image/png", "sizes": ["180x180"]}],

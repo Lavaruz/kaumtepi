@@ -50,12 +50,12 @@
    {"@type":"ListItem","position":3,"name":"rak kalian","description":"Rak dan tumpukan buku kiriman pembaca."},
    {"@type":"ListItem","position":4,"name":"toko kecil","description":"Profil toko buku independen dan perpustakaan komunitas."},
    {"@type":"ListItem","position":5,"name":"receh","description":"Humor kecil untuk pembaca."},
-   {"@type":"ListItem","position":6,"name":"barang","description":"Aksesori baca rilisan terbatas dari Kaum Tepi."}]},
+   {"@type":"ListItem","position":6,"name":"barang","description":"Aksesori baca dari Kaum Tepi. Segera."}]},
   {"@type":"FAQPage","@id":"https://kaumtepi.work/#tanya","mainEntity":[
    {"@type":"Question","name":"Apa itu Kaum Tepi?","acceptedAnswer":{"@type":"Answer","text":"Kaum Tepi adalah media kecil tentang budaya baca di Indonesia. Kami menerbitkan catatan, panduan membaca, rak kiriman pembaca, dan profil toko buku kecil, terutama di Instagram @kaumtepi."}},
    {"@type":"Question","name":"Apakah Kaum Tepi gerakan politik?","acceptedAnswer":{"@type":"Answer","text":"Bukan. Kaum Tepi tidak partisan. Sikap kami adalah literasi kritis: membaca dengan pelan, bertanya, dan memutuskan sendiri."}},
    {"@type":"Question","name":"Bagaimana cara mengirim foto rak buku?","acceptedAnswer":{"@type":"Answer","text":"Foto rak atau tumpukan buku, isi templat Rak Kalian di situs ini, lalu kirim lewat DM Instagram ke @kaumtepi. Kiriman yang dimuat akan diberi kredit akun."}},
-   {"@type":"Question","name":"Kapan Drop 01 dirilis dan berapa harganya?","acceptedAnswer":{"@type":"Answer","text":"Tanggal rilis Drop 01 belum diumumkan. Harga masih perkiraan, mulai sekitar Rp25.000 untuk pembatas buku. Daftar Surat dari Tepi untuk kabar pertama."}}]}
+   {"@type":"Question","name":"Apakah Kaum Tepi menjual barang?","acceptedAnswer":{"@type":"Answer","text":"Belum. Rubrik barang sedang disiapkan. Daftar Surat dari Tepi untuk kabar pertama."}}]}
  ]
 }
 </script>
@@ -137,7 +137,7 @@ nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,
 /* carousel */
 .car{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 18px;margin-top:30px;scrollbar-width:none}
 .car figure{flex:0 0 clamp(230px,30vw,330px);scroll-snap-align:start;margin:0}
-.car img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;box-shadow:0 10px 30px -18px rgba(40,25,10,.5)}
+.car img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;display:block;box-shadow:0 10px 30px -18px rgba(40,25,10,.5)}
 .car figcaption{margin-top:10px}
 .cnav{display:flex;gap:8px;margin-top:6px}.cnav button{width:44px;height:44px;border:1.5px solid var(--ink);background:none;color:var(--ink);font:18px var(--sans);cursor:pointer;border-radius:2px}
 .hd{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap}
@@ -151,22 +151,12 @@ nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,
 .steps li::before{counter-increment:s;content:counter(s);position:absolute;left:0;top:12px;font:italic 500 24px/1 var(--serif);color:var(--ok)}
 .tpl{background:color-mix(in srgb,var(--bg) 7%,var(--ink));border:1px dashed color-mix(in srgb,var(--bg) 30%,transparent);padding:22px;font:15px/1.7 var(--mono);white-space:pre-wrap;position:relative}
 .rak .btn{border-color:var(--bg);color:var(--bg)}.rak .btn.p{background:#9C2A22;border-color:#9C2A22;color:#F1EBDD}
+.soon{display:flex;gap:clamp(24px,4vw,56px);align-items:center;flex-wrap:wrap}
+.ghost{width:84px;aspect-ratio:1/3;border:1.5px dashed var(--mute);position:relative;transform:rotate(-4deg);flex:none}
+.ghost::before{content:"";position:absolute;top:7%;left:50%;width:9px;height:9px;margin-left:-4.5px;border-radius:50%;border:1.5px dashed var(--mute)}
+.ghost span{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) rotate(-90deg);font:italic 14px var(--mono);color:var(--mute);white-space:nowrap}
+.soon>div:last-child{flex:1 1 320px}
 /* barang */
-.bgrid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px);align-items:center}
-.obj{display:flex;gap:clamp(18px,3vw,36px);align-items:flex-end;justify-content:center;padding:30px 0}
-.bm{width:clamp(78px,9vw,104px);aspect-ratio:1/3;background:var(--redbg);position:relative;color:#F1EBDD;padding:26% 12% 0;box-shadow:0 18px 30px -16px rgba(40,25,10,.6);transform:rotate(-4deg)}
-.bm::before{content:"";position:absolute;left:14%;top:0;bottom:0;width:1.5px;background:#F1EBDD;opacity:.8}
-.bm::after{content:"";position:absolute;top:6%;left:50%;width:9px;height:9px;margin-left:-4.5px;border-radius:50%;background:var(--bg)}
-.bm b{display:block;font:italic 600 clamp(20px,2.4vw,26px)/1 var(--serif);margin-left:14%;margin-top:30%}
-.bm small{position:absolute;bottom:7%;left:26%;font:italic 9px var(--mono);color:#E7C98E}
-.bm.k{background:#F7F2E7;color:#1F1D1B;transform:rotate(5deg) translateY(-10px)}
-.bm.k::before{background:#9C2A22;opacity:1}.bm.k b i{color:#9C2A22}.bm.k small{color:#6B645C}
-.sl{width:clamp(150px,18vw,200px);aspect-ratio:3/4;background:#C9A878;position:relative;box-shadow:0 18px 30px -16px rgba(40,25,10,.6)}
-.sl::before{content:"";position:absolute;left:14%;top:0;bottom:0;width:7px;background:#9C2A22}
-.sl span{position:absolute;right:12%;bottom:12%;background:#F1EBDD;color:#1F1D1B;font:italic 600 14px var(--serif);padding:4px 8px}
-.plist{list-style:none;margin:22px 0;padding:0}
-.plist li{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
-.plist .pr{white-space:nowrap;font-variant-numeric:tabular-nums}
 /* form */
 form{display:grid;gap:14px;margin-top:22px;max-width:520px}
 label{font-size:14px;font-weight:500;display:grid;gap:6px}
@@ -189,7 +179,7 @@ footer{position:relative;z-index:2;border-top:1px solid var(--line);display:grid
 .fc{padding-left:clamp(22px,4vw,64px);display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:flex-end}
 .stamp{width:112px;height:112px}
 .fl{display:flex;gap:18px;flex-wrap:wrap;font-size:15px}
-@media(max-width:900px){.hgrid,.rgrid,.bgrid{grid-template-columns:minmax(0,1fr)}.stack{max-width:400px}.cols{grid-template-columns:minmax(0,1fr)}.nv a.l{display:none}}
+@media(max-width:900px){.hgrid,.rgrid{grid-template-columns:minmax(0,1fr)}.stack{max-width:400px}.cols{grid-template-columns:minmax(0,1fr)}.nv a.l{display:none}}
 @media(max-width:600px){:root{--gut:18px}.band>.m{display:none}.band>.c,.nv,.fc{padding-left:22px}
  .band{grid-template-columns:var(--gut) minmax(0,1fr)}.mark{display:none}.toc li{grid-template-columns:minmax(0,1fr)}.toc .note{white-space:normal}
  .ttl{font-size:clamp(68px,22vw,110px)}.m-in{display:block!important;margin-bottom:12px}}
@@ -206,7 +196,6 @@ footer{position:relative;z-index:2;border-top:1px solid var(--line);display:grid
   <a class="wm" href="#top">kaum <i>tepi</i></a>
   <a class="l" href="#rubrik">rubrik</a>
   <a class="l" href="#rak">rak kalian</a>
-  <a class="l" href="#barang">barang</a>
   <a class="l" href="#tanya">tanya</a>
   <a class="btn p" href="https://instagram.com/kaumtepi" target="_blank" rel="noopener">ikuti @kaumtepi</a>
  </div>
@@ -259,19 +248,19 @@ footer{position:relative;z-index:2;border-top:1px solid var(--line);display:grid
    <li><span class="n">rak kalian</span><p>Rak, tumpukan, dan meja baca kiriman pembaca. Tanpa kurasi estetika, yang penting jujur.</p><span class="note">kiriman pembaca</span></li>
    <li><span class="n">toko kecil</span><p>Profil toko buku independen, perpustakaan komunitas, dan lapak di sudut kota yang layak didatangi.</p><span class="note">liputan</span></li>
    <li><span class="n">receh</span><p>Hal-hal kecil yang hanya dimengerti pembaca. Untuk ditertawakan, lalu dikirim ke teman.</p><span class="note">humor</span></li>
-   <li class="own"><span class="n">barang</span><p>Aksesori baca yang kami buat sendiri, sesekali. Rubrik paling jarang, sengaja.</p><span class="note">rilisan terbatas</span></li>
+   <li class="own"><span class="n">barang</span><p>Aksesori baca yang kami buat sendiri, sesekali. Rubrik paling jarang, sengaja.</p><span class="note">segera</span></li>
   </ol>
  </div>
 </section>
 
 <section class="band" aria-labelledby="car-h" style="padding-top:0">
- <div class="m"><p class="note">[ contoh terbitan ]</p></div>
+ <div class="m"><p class="note">[ segera terbit ]</p></div>
  <div class="c">
   <div class="hd">
-   <div><h2 id="car-h">Catatan no. 0001</h2><p class="lede" style="margin:10px 0 0">Carousel perkenalan di Instagram. Geser untuk membaca.</p></div>
+   <div><h2 id="car-h">Catatan pertama.</h2><p class="lede" style="margin:10px 0 0">Cuplikan seri perkenalan yang akan terbit di @kaumtepi. Geser untuk membaca lebih dulu.</p></div>
    <div class="cnav"><button type="button" id="prv" aria-label="Sebelumnya">←</button><button type="button" id="nxt" aria-label="Berikutnya">→</button></div>
   </div>
-  <div class="car" id="car" tabindex="0" aria-label="Carousel catatan no. 0001">
+  <div class="car" id="car" tabindex="0" aria-label="Cuplikan seri perkenalan Kaum Tepi">
    <figure><img src="/img/intro-1.jpg" width="640" height="800" loading="lazy" decoding="async" alt="Slide 1: kaum tepi."><figcaption class="note">1/4 · sampul</figcaption></figure>
    <figure><img src="/img/intro-2.jpg" width="640" height="800" loading="lazy" decoding="async" alt="Slide 2: Banyak gagasan lahir di tepi."><figcaption class="note">2/4 · sudut pandang</figcaption></figure>
    <figure><img src="/img/intro-3.jpg" width="640" height="800" loading="lazy" decoding="async" alt="Slide 3: Yang kami catat."><figcaption class="note">3/4 · yang kami catat</figcaption></figure>
@@ -313,24 +302,15 @@ buku yang terakhir bikin ragu, dan kenapa:
 </section>
 
 <section class="band" id="barang" aria-labelledby="brg-h">
- <div class="m"><p class="note">[ rubrik: barang ]</p><p class="note" style="margin-top:80px">satu dari lima<br>unggahan,<br>paling banyak.</p></div>
+ <div class="m"><p class="note">[ rubrik: barang ]</p></div>
  <div class="c">
-  <div class="bgrid">
-   <div class="obj" aria-label="Ilustrasi pembatas buku dan sarung buku">
-    <div class="bm"><b>kt</b><small>no. 0042/0500</small></div>
-    <div class="bm k"><b>kaum <i>tepi</i></b><small>catatan pinggir</small></div>
-    <div class="sl"><span>kaum tepi</span></div>
-   </div>
+  <div class="soon">
+   <div class="ghost" aria-hidden="true"><span>segera</span></div>
    <div>
-    <p class="note">drop 01 · seri catatan pinggir</p>
-    <h2 id="brg-h" style="margin-top:10px">Barang kecil untuk yang membaca pelan.</h2>
-    <p class="lede" style="margin-top:14px">Pembatas buku bernomor dan sarung buku kanvas dengan garis tepi merah. Dibuat sedikit, oleh vendor lokal. Kalau habis, ya habis.</p>
-    <ul class="plist">
-     <li><span>Pembatas buku, art carton 400 gsm, foil oker</span><span class="pr">± Rp25.000</span></li>
-     <li><span>Sarung buku kanvas, pita merah di tepi</span><span class="pr">± Rp95.000</span></li>
-     <li><span>Paket hadiah: sarung, 2 pembatas, amplop kraft</span><span class="pr">± Rp135.000</span></li>
-    </ul>
-    <p class="note">Harga masih perkiraan dan bisa berubah saat rilis.</p>
+    <p class="note">belum dibuka</p>
+    <h2 id="brg-h" style="margin-top:10px">Sedang disiapkan, <em class="r">pelan-pelan.</em></h2>
+    <p class="lede" style="margin-top:14px">Rubrik barang belum dibuka. Kabar pertamanya akan datang lewat Surat dari Tepi dan @kaumtepi, tidak lebih awal.</p>
+    <div class="ctas"><a class="btn" href="#kabar">Kabari saya</a></div>
    </div>
   </div>
  </div>
@@ -340,13 +320,13 @@ buku yang terakhir bikin ragu, dan kenapa:
  <div class="m"><p class="note">[ surat dari tepi ]</p></div>
  <div class="c">
   <h2 id="kab-h">Satu surat sebulan. <em class="r">Tidak lebih.</em></h2>
-  <p class="lede" style="margin-top:14px">Rangkuman catatan bulan ini, satu toko kecil yang layak didatangi, dan kabar pertama saat Drop 01 dibuka.</p>
+  <p class="lede" style="margin-top:14px">Rangkuman catatan bulan ini, satu toko kecil yang layak didatangi, dan kabar pertama saat rubrik barang dibuka.</p>
   <!-- Isi data-endpoint dengan URL layanan email (mis. Formspree, Buttondown, Mailchimp) agar formulir benar-benar terkirim. -->
   <form id="f" novalidate data-endpoint="">
    <div class="fi" style="display:grid;gap:14px">
     <label for="em">Email<input id="em" type="email" autocomplete="email" placeholder="nama@surel.com" required></label>
     <label class="chk"><input type="checkbox" id="c1" checked> Surat bulanan dari Kaum Tepi</label>
-    <label class="chk"><input type="checkbox" id="c2" checked> Kabari saat Drop 01 dibuka</label>
+    <label class="chk"><input type="checkbox" id="c2" checked> Kabari saat barang pertama rilis</label>
     <p class="err" id="er" aria-live="polite"></p>
     <div><button class="btn p" type="submit">Catat saya</button></div>
    </div>
@@ -364,7 +344,7 @@ buku yang terakhir bikin ragu, dan kenapa:
    <details open><summary>Apa itu Kaum Tepi?</summary><p>Media kecil tentang budaya baca di Indonesia. Kami menerbitkan catatan, panduan membaca, rak kiriman pembaca, dan profil toko buku kecil, terutama di Instagram <a href="https://instagram.com/kaumtepi" rel="noopener">@kaumtepi</a>.</p></details>
    <details><summary>Apakah Kaum Tepi gerakan politik?</summary><p>Bukan. Kami tidak partisan. Sikap kami adalah literasi kritis: membaca dengan pelan, bertanya, dan memutuskan sendiri.</p></details>
    <details><summary>Bagaimana cara mengirim foto rak buku?</summary><p>Foto rak atau tumpukan buku, isi <a href="#rak">templat Rak Kalian</a>, lalu kirim lewat DM Instagram ke @kaumtepi. Kiriman yang dimuat diberi kredit akun.</p></details>
-   <details><summary>Kapan Drop 01 dirilis dan berapa harganya?</summary><p>Tanggal rilis belum diumumkan. Harga masih perkiraan, mulai sekitar Rp25.000 untuk pembatas buku. Daftar <a href="#kabar">Surat dari Tepi</a> untuk kabar pertama.</p></details>
+   <details><summary>Apakah Kaum Tepi menjual barang?</summary><p>Belum. Rubrik barang sedang disiapkan. Daftar <a href="#kabar">Surat dari Tepi</a> untuk kabar pertama.</p></details>
   </div>
  </div>
 </section>
@@ -419,7 +399,7 @@ buku yang terakhir bikin ragu, dan kenapa:
   {name:'kaumtepi_rubrik',description:'Daftar enam rubrik Kaum Tepi beserta deskripsi dan formatnya.',inputSchema:{type:'object',properties:{}},annotations:{readOnlyHint:true},execute:async()=>text(RUBRIK)},
   {name:'kaumtepi_templat_rak',description:'Templat teks untuk mengirim foto rak buku ke rubrik Rak Kalian lewat DM Instagram @kaumtepi.',inputSchema:{type:'object',properties:{}},annotations:{readOnlyHint:true},execute:async()=>text(document.getElementById('tpl').textContent)},
   {name:'kaumtepi_buka_bagian',description:'Gulir halaman ke salah satu bagian: top, rubrik, rak, barang, kabar, tanya.',inputSchema:{type:'object',properties:{bagian:{type:'string',enum:SECTIONS}},required:['bagian']},execute:async({bagian})=>{const el=document.getElementById(bagian);if(!el)return text('Bagian tidak ditemukan.');el.scrollIntoView({behavior:'smooth'});return text('Membuka bagian '+bagian+'.')}},
-  {name:'kaumtepi_daftar_surat',description:'Isi formulir Surat dari Tepi (newsletter bulanan dan kabar Drop 01) dengan email pengguna. Hanya jalankan atas permintaan pengguna.',inputSchema:{type:'object',properties:{email:{type:'string',format:'email'},surat_bulanan:{type:'boolean',default:true},kabar_drop:{type:'boolean',default:true}},required:['email']},execute:async({email,surat_bulanan=true,kabar_drop=true})=>{em.value=email;document.getElementById('c1').checked=!!surat_bulanan;document.getElementById('c2').checked=!!kabar_drop;f.requestSubmit();return text(f.classList.contains('done')?'Formulir terisi dan dikirim.':'Gagal: '+er.textContent)}}
+  {name:'kaumtepi_daftar_surat',description:'Isi formulir Surat dari Tepi (newsletter bulanan dan kabar rilis barang pertama) dengan email pengguna. Hanya jalankan atas permintaan pengguna.',inputSchema:{type:'object',properties:{email:{type:'string',format:'email'},surat_bulanan:{type:'boolean',default:true},kabar_drop:{type:'boolean',default:true}},required:['email']},execute:async({email,surat_bulanan=true,kabar_drop=true})=>{em.value=email;document.getElementById('c1').checked=!!surat_bulanan;document.getElementById('c2').checked=!!kabar_drop;f.requestSubmit();return text(f.classList.contains('done')?'Formulir terisi dan dikirim.':'Gagal: '+er.textContent)}}
  ];
  try{
   const mc=navigator.modelContext;

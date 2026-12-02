@@ -25,9 +25,9 @@ const TOOLS = [
     annotations: { readOnlyHint: true, openWorldHint: false },
   },
   {
-    name: "get_drop",
-    title: "Info Drop 01",
-    description: "Info rilisan Drop 01 (Seri Catatan Pinggir): barang, status, dan perkiraan harga dalam rupiah. Harga masih perkiraan.",
+    name: "get_barang",
+    title: "Status rubrik barang",
+    description: "Status rubrik barang Kaum Tepi. Saat ini belum dibuka (segera).",
     inputSchema: { type: "object", properties: {}, additionalProperties: false },
     annotations: { readOnlyHint: true, openWorldHint: false },
   },
@@ -58,7 +58,7 @@ async function callTool(name, env, origin) {
   const site = await (await asset(env, origin, "/api/site.json")).json();
   if (name === "get_rubrik") return site.rubrik;
   if (name === "get_rak_kalian") return site.rak_kalian;
-  if (name === "get_drop") return site.drop_01;
+  if (name === "get_barang") return site.barang;
   return undefined;
 }
 
@@ -74,7 +74,7 @@ async function handle(msg, env, origin) {
         protocolVersion: SUPPORTED.includes(asked) ? asked : SUPPORTED[0],
         capabilities: { tools: { listChanged: false }, resources: { listChanged: false } },
         serverInfo: SERVER_INFO,
-        instructions: "Server baca-saja untuk Kaum Tepi, media budaya baca berbahasa Indonesia. Pakai get_rubrik, get_rak_kalian, get_drop, atau get_page_markdown.",
+        instructions: "Server baca-saja untuk Kaum Tepi, media budaya baca berbahasa Indonesia. Pakai get_rubrik, get_rak_kalian, get_barang, atau get_page_markdown.",
       });
     }
     case "ping":

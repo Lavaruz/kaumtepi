@@ -7,12 +7,36 @@
   "situs": "https://kaumtepi.work/",
   "instagram": "https://instagram.com/kaumtepi",
   "rubrik": [
-    {"nama": "catatan", "deskripsi": "Opini pendek soal buku, kebiasaan membaca, dan dunia penerbitan. Punya pendapat, tidak menggurui.", "format": "esai, carousel"},
-    {"nama": "panduan", "deskripsi": "Mulai dari mana, membaca yang tebal tanpa menyerah, buku pertama untuk topik yang menakutkan.", "format": "daftar, cara"},
-    {"nama": "rak kalian", "deskripsi": "Rak, tumpukan, dan meja baca kiriman pembaca. Tanpa kurasi estetika, yang penting jujur.", "format": "kiriman pembaca"},
-    {"nama": "toko kecil", "deskripsi": "Profil toko buku independen, perpustakaan komunitas, dan lapak di sudut kota yang layak didatangi.", "format": "liputan"},
-    {"nama": "receh", "deskripsi": "Hal-hal kecil yang hanya dimengerti pembaca. Untuk ditertawakan, lalu dikirim ke teman.", "format": "humor"},
-    {"nama": "barang", "deskripsi": "Aksesori baca yang kami buat sendiri, sesekali. Rubrik paling jarang, sengaja.", "format": "rilisan terbatas"}
+    {
+      "nama": "catatan",
+      "deskripsi": "Opini pendek soal buku, kebiasaan membaca, dan dunia penerbitan. Punya pendapat, tidak menggurui.",
+      "format": "esai, carousel"
+    },
+    {
+      "nama": "panduan",
+      "deskripsi": "Mulai dari mana, membaca yang tebal tanpa menyerah, buku pertama untuk topik yang menakutkan.",
+      "format": "daftar, cara"
+    },
+    {
+      "nama": "rak kalian",
+      "deskripsi": "Rak, tumpukan, dan meja baca kiriman pembaca. Tanpa kurasi estetika, yang penting jujur.",
+      "format": "kiriman pembaca"
+    },
+    {
+      "nama": "toko kecil",
+      "deskripsi": "Profil toko buku independen, perpustakaan komunitas, dan lapak di sudut kota yang layak didatangi.",
+      "format": "liputan"
+    },
+    {
+      "nama": "receh",
+      "deskripsi": "Hal-hal kecil yang hanya dimengerti pembaca. Untuk ditertawakan, lalu dikirim ke teman.",
+      "format": "humor"
+    },
+    {
+      "nama": "barang",
+      "deskripsi": "Aksesori baca yang kami buat sendiri, sesekali. Rubrik paling jarang, sengaja.",
+      "format": "segera"
+    }
   ],
   "rak_kalian": {
     "cara_kirim": [
@@ -22,14 +46,8 @@
     ],
     "templat": "RAK KALIAN\nnama / akun   : \nkota          : \nsedang dibaca : 1. \n                2. \n                3. \nbuku yang terakhir bikin ragu, dan kenapa:\n"
   },
-  "drop_01": {
-    "nama": "Seri Catatan Pinggir",
-    "status": "belum dirilis",
-    "catatan_harga": "Harga masih perkiraan dan bisa berubah saat rilis.",
-    "barang": [
-      {"nama": "Pembatas buku, art carton 400 gsm, foil oker", "perkiraan_harga_idr": 25000},
-      {"nama": "Sarung buku kanvas, pita merah di tepi", "perkiraan_harga_idr": 95000},
-      {"nama": "Paket hadiah: sarung, 2 pembatas, amplop kraft", "perkiraan_harga_idr": 135000}
-    ]
+  "barang": {
+    "status": "segera",
+    "keterangan": "Rubrik barang belum dibuka dan sedang disiapkan. Kabar pertama lewat Surat dari Tepi dan @kaumtepi."
   }
 }

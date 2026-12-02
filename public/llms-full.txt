@@ -31,13 +31,13 @@ Banyak gagasan lahir di tepi: di catatan pinggir, di toko buku kecil, di kepala 
 | rak kalian | Rak, tumpukan, dan meja baca kiriman pembaca. Tanpa kurasi estetika, yang penting jujur. | kiriman pembaca |
 | toko kecil | Profil toko buku independen, perpustakaan komunitas, dan lapak di sudut kota yang layak didatangi. | liputan |
 | receh | Hal-hal kecil yang hanya dimengerti pembaca. Untuk ditertawakan, lalu dikirim ke teman. | humor |
-| barang | Aksesori baca yang kami buat sendiri, sesekali. Rubrik paling jarang, sengaja. | rilisan terbatas |
+| barang | Aksesori baca yang kami buat sendiri, sesekali. Rubrik paling jarang, sengaja. | segera |
 
-## Contoh terbitan: catatan no. 0001
+## Segera terbit: seri perkenalan
 
-Carousel perkenalan di Instagram, empat slide:
+Cuplikan carousel perkenalan yang akan terbit di Instagram @kaumtepi:
 
-1. kaum tepi.
+1. kaum tepi. dari tepi kami bermula.
 2. Banyak gagasan lahir di tepi. Di catatan pinggir halaman. Di toko buku kecil. Di kepala pembaca yang tidak berhenti bertanya.
 3. Yang kami catat: catatan pinggir dari buku yang dibaca, panduan membaca, rak dan tumpukan buku pembaca, toko buku kecil dan perpustakaan.
 4. Yang di tepi sering melihat lebih jelas.
@@ -62,21 +62,13 @@ buku yang terakhir bikin ragu, dan kenapa:
 
 Dengan mengirim, pengirim mengizinkan foto dimuat dengan kredit akun.
 
-## Barang: drop 01, seri catatan pinggir
+## Barang
 
-Barang kecil untuk yang membaca pelan. Pembatas buku bernomor dan sarung buku kanvas dengan garis tepi merah. Dibuat sedikit, oleh vendor lokal.
-
-| Barang | Perkiraan harga |
-|---|---|
-| Pembatas buku, art carton 400 gsm, foil oker | sekitar Rp25.000 |
-| Sarung buku kanvas, pita merah di tepi | sekitar Rp95.000 |
-| Paket hadiah: sarung, 2 pembatas, amplop kraft | sekitar Rp135.000 |
-
-Harga masih perkiraan dan bisa berubah saat rilis.
+Rubrik barang belum dibuka dan sedang disiapkan. Kabar pertamanya akan datang lewat Surat dari Tepi dan @kaumtepi.
 
 ## Surat dari Tepi
 
-Satu surat sebulan, tidak lebih. Rangkuman catatan bulan ini, satu toko kecil yang layak didatangi, dan kabar pertama saat Drop 01 dibuka. Daftar lewat formulir di https://kaumtepi.work/#kabar.
+Satu surat sebulan, tidak lebih. Rangkuman catatan bulan ini, satu toko kecil yang layak didatangi, dan kabar pertama saat rubrik barang dibuka. Daftar lewat formulir di https://kaumtepi.work/#kabar.
 
 ## Yang sering ditanyakan
 
@@ -89,5 +81,5 @@ Bukan. Kami tidak partisan. Sikap kami adalah literasi kritis: membaca dengan pe
 **Bagaimana cara mengirim foto rak buku?**
 Foto rak atau tumpukan buku, isi templat Rak Kalian, lalu kirim lewat DM Instagram ke @kaumtepi. Kiriman yang dimuat diberi kredit akun.
 
-**Kapan Drop 01 dirilis dan berapa harganya?**
-Tanggal rilis belum diumumkan. Harga masih perkiraan, mulai sekitar Rp25.000 untuk pembatas buku. Daftar Surat dari Tepi untuk kabar pertama.
+**Apakah Kaum Tepi menjual barang?**
+Belum. Rubrik barang sedang disiapkan. Daftar Surat dari Tepi untuk kabar pertama.

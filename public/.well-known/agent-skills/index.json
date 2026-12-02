@@ -4,9 +4,9 @@
     {
       "name": "kaumtepi",
       "type": "skill-md",
-      "description": "Gunakan saat pengguna bertanya tentang Kaum Tepi (@kaumtepi), media budaya baca berbahasa Indonesia, rubriknya, cara mengirim Rak Kalian, atau Drop 01.",
+      "description": "Gunakan saat pengguna bertanya tentang Kaum Tepi (@kaumtepi), media budaya baca berbahasa Indonesia, rubriknya, cara mengirim Rak Kalian, atau rubrik barang.",
       "url": "/.well-known/agent-skills/kaumtepi/SKILL.md",
-      "digest": "sha256:729d5c9cbbd275df22b77a5f199e20f48242df647542889dc682c88dc8af6ee8"
+      "digest": "sha256:ad5f24db10b0346d2287d4400318c0a04ad34b6ae25009e6010ba2243894561d"
     }
   ]
 }
