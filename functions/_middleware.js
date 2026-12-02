@@ -7,7 +7,9 @@ const LINK =
   '</openapi.json>; rel="service-desc"; type="application/openapi+json", ' +
   '</llms.txt>; rel="service-doc"; type="text/plain", ' +
   '</index.md>; rel="alternate"; type="text/markdown", ' +
-  '</sitemap.xml>; rel="sitemap"; type="application/xml"';
+  '</sitemap.xml>; rel="sitemap"; type="application/xml", ' +
+  '</.well-known/ai-catalog.json>; rel="describedby"; type="application/json", ' +
+  '</.well-known/search?q={query}>; rel="search"; type="text/markdown"';
 
 function wantsMarkdown(request) {
   const accept = (request.headers.get("Accept") || "").toLowerCase();

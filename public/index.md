@@ -3,6 +3,11 @@ title: "Kaum Tepi: media budaya baca, dari tepi kami bermula"
 description: "Kaum Tepi (@kaumtepi) adalah media kecil tentang budaya baca di Indonesia."
 url: https://kaumtepi.work/
 lang: id
+agent:
+  endpoint: https://kaumtepi.work/.well-known/search?q={query}
+  method: GET
+  instructions: Cari isi situs Kaum Tepi. Ganti {query} dengan kata kunci, hasil berupa Markdown.
+  documentation: https://kaumtepi.work/llms.txt
 ---
 
 # kaum tepi.

@@ -17,6 +17,8 @@ Situs ini satu halaman. Versi Markdown tersedia di /index.md, atau minta halaman
 - [Server MCP](https://kaumtepi.work/mcp): MCP streamable HTTP, tanpa autentikasi, alat baca-saja
 - [MCP Server Card](https://kaumtepi.work/.well-known/mcp/server-card.json)
 - [Agent Skills](https://kaumtepi.work/.well-known/agent-skills/index.json)
+- [Pencarian untuk agen](https://kaumtepi.work/.well-known/search?q=rak): `GET /.well-known/search?q={query}`, hasil Markdown
+- [ARD / AI Catalog](https://kaumtepi.work/.well-known/ai-catalog.json)
 
 ## Optional
 

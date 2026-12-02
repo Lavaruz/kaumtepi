@@ -1,0 +1,78 @@
+{
+  "specVersion": "1.0",
+  "host": {
+    "displayName": "Kaum Tepi",
+    "identifier": "did:web:kaumtepi.work",
+    "url": "https://kaumtepi.work/",
+    "description": "Media kecil tentang budaya baca di Indonesia."
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:kaumtepi.work:mcp:site",
+      "displayName": "Kaum Tepi MCP",
+      "type": "application/mcp-server-card+json",
+      "url": "https://kaumtepi.work/.well-known/mcp/server-card.json",
+      "description": "Server MCP baca-saja: rubrik, templat Rak Kalian, status rubrik barang, isi situs dalam Markdown.",
+      "capabilities": [
+        "get_rubrik",
+        "get_rak_kalian",
+        "get_barang",
+        "get_page_markdown"
+      ],
+      "tags": [
+        "budaya baca",
+        "buku",
+        "indonesia"
+      ],
+      "representativeQueries": [
+        "apa saja rubrik Kaum Tepi",
+        "bagaimana cara mengirim foto rak buku ke Kaum Tepi",
+        "apakah Kaum Tepi sudah menjual pembatas buku"
+      ]
+    },
+    {
+      "identifier": "urn:air:kaumtepi.work:skills:kaumtepi",
+      "displayName": "Skill Kaum Tepi",
+      "type": "application/agent-skills+json",
+      "url": "https://kaumtepi.work/.well-known/agent-skills/index.json",
+      "description": "Agent Skill untuk menjawab pertanyaan tentang Kaum Tepi dan membantu mengirim Rak Kalian.",
+      "representativeQueries": [
+        "jelaskan apa itu Kaum Tepi",
+        "bantu saya ikut rubrik Rak Kalian"
+      ]
+    },
+    {
+      "identifier": "urn:air:kaumtepi.work:api:site",
+      "displayName": "Kaum Tepi API",
+      "type": "application/openapi+json",
+      "url": "https://kaumtepi.work/openapi.json",
+      "description": "API baca-saja untuk data situs Kaum Tepi.",
+      "representativeQueries": [
+        "ambil daftar rubrik Kaum Tepi dalam JSON",
+        "data situs Kaum Tepi"
+      ]
+    },
+    {
+      "identifier": "urn:air:kaumtepi.work:search:site",
+      "displayName": "Pencarian Kaum Tepi",
+      "type": "text/markdown",
+      "url": "https://kaumtepi.work/.well-known/search?q={query}",
+      "description": "Pencarian seluruh situs untuk agen, hasil dalam Markdown.",
+      "representativeQueries": [
+        "cari rak kalian di Kaum Tepi",
+        "cari toko buku kecil di Kaum Tepi"
+      ]
+    },
+    {
+      "identifier": "urn:air:kaumtepi.work:docs:llms",
+      "displayName": "llms.txt Kaum Tepi",
+      "type": "text/markdown",
+      "url": "https://kaumtepi.work/llms.txt",
+      "description": "Ringkasan situs untuk model bahasa.",
+      "representativeQueries": [
+        "ringkasan situs Kaum Tepi",
+        "halaman penting Kaum Tepi"
+      ]
+    }
+  ]
+}

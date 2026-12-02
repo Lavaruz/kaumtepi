@@ -17,6 +17,11 @@
 <link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
 <link rel="sitemap" type="application/xml" href="/sitemap.xml">
 <link rel="api-catalog" href="/.well-known/api-catalog">
+<meta name="agent:endpoint" content="https://kaumtepi.work/.well-known/search?q={query}">
+<meta name="agent:method" content="GET">
+<meta name="agent:instructions" content="Cari isi situs Kaum Tepi: ganti {query} dengan kata kunci, hasil berupa Markdown. Versi Markdown halaman di /index.md, server MCP di /mcp.">
+<meta name="agent:documentation" content="https://kaumtepi.work/llms.txt">
+<link rel="search" type="text/markdown" href="/.well-known/search?q={query}" title="Pencarian Kaum Tepi">
 <link rel="service-desc" type="application/openapi+json" href="/openapi.json">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">

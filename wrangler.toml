@@ -9,4 +9,4 @@ not_found_handling = "404-page"
 html_handling = "auto-trailing-slash"
 # Worker jalan dulu hanya untuk beranda (negosiasi Markdown) dan /mcp.
 # File lain disajikan langsung sebagai aset statis.
-run_worker_first = ["/", "/index.html", "/mcp"]
+run_worker_first = ["/", "/index.html", "/mcp", "/.well-known/search"]
