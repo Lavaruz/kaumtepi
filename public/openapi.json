@@ -8,7 +8,7 @@
     "contact": {"name": "Kaum Tepi", "url": "https://instagram.com/kaumtepi"},
     "license": {"name": "CC BY 4.0", "url": "https://creativecommons.org/licenses/by/4.0/"}
   },
-  "servers": [{"url": "https://kaumtepi.pages.dev"}],
+  "servers": [{"url": "https://kaumtepi.work"}],
   "paths": {
     "/api/site.json": {
       "get": {

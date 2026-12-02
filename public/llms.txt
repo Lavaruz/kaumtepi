@@ -6,18 +6,18 @@ Situs ini satu halaman. Versi Markdown tersedia di /index.md, atau minta halaman
 
 ## Halaman
 
-- [Beranda (Markdown)](https://kaumtepi.pages.dev/index.md): seluruh isi situs dalam Markdown
-- [Beranda (HTML)](https://kaumtepi.pages.dev/): halaman utama
+- [Beranda (Markdown)](https://kaumtepi.work/index.md): seluruh isi situs dalam Markdown
+- [Beranda (HTML)](https://kaumtepi.work/): halaman utama
 - [Instagram @kaumtepi](https://instagram.com/kaumtepi): tempat terbit utama
 
 ## Data dan alat untuk agen
 
-- [Data situs (JSON)](https://kaumtepi.pages.dev/api/site.json): rubrik, cara kirim Rak Kalian, info Drop 01
-- [OpenAPI](https://kaumtepi.pages.dev/openapi.json): deskripsi API baca-saja
-- [Server MCP](https://kaumtepi.pages.dev/mcp): MCP streamable HTTP, tanpa autentikasi, alat baca-saja
-- [MCP Server Card](https://kaumtepi.pages.dev/.well-known/mcp/server-card.json)
-- [Agent Skills](https://kaumtepi.pages.dev/.well-known/agent-skills/index.json)
+- [Data situs (JSON)](https://kaumtepi.work/api/site.json): rubrik, cara kirim Rak Kalian, info Drop 01
+- [OpenAPI](https://kaumtepi.work/openapi.json): deskripsi API baca-saja
+- [Server MCP](https://kaumtepi.work/mcp): MCP streamable HTTP, tanpa autentikasi, alat baca-saja
+- [MCP Server Card](https://kaumtepi.work/.well-known/mcp/server-card.json)
+- [Agent Skills](https://kaumtepi.work/.well-known/agent-skills/index.json)
 
 ## Optional
 
-- [llms-full.txt](https://kaumtepi.pages.dev/llms-full.txt): isi lengkap dalam satu berkas
+- [llms-full.txt](https://kaumtepi.work/llms-full.txt): isi lengkap dalam satu berkas

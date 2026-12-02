@@ -32,4 +32,4 @@ User-agent: CCBot
 Content-Signal: ai-train=yes, search=yes, ai-input=yes
 Allow: /
 
-Sitemap: https://kaumtepi.pages.dev/sitemap.xml
+Sitemap: https://kaumtepi.work/sitemap.xml

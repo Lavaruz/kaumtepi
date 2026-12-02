@@ -28,23 +28,20 @@ functions/
 wrangler.toml
 ```
 
-## Deploy ke Cloudflare Pages
+## Deploy ke Cloudflare Pages (domain kaumtepi.work)
 
-1. Cloudflare dashboard > Workers & Pages > Create > Pages > Connect to Git, pilih repo ini.
-2. Framework preset: **None**. Build command: kosongkan. Build output directory: `public`.
-3. Simpan nama project `kaumtepi` supaya alamatnya `https://kaumtepi.pages.dev`.
+1. Cloudflare dashboard > Workers & Pages > Create > Pages > Connect to Git, pilih repo `Lavaruz/kaumtepi`, branch `main`.
+2. Framework preset: **None**. Build command: kosongkan. Build output directory: `public`. Save and Deploy.
+3. Tambahkan domain `kaumtepi.work` ke Cloudflare (Add a site, paket Free), lalu ganti nameserver di registrar domain ke nameserver Cloudflare.
+4. Di project Pages: Custom domains > Set up a custom domain > `kaumtepi.work`. Ulangi untuk `www.kaumtepi.work`.
+5. Arahkan `www` ke domain utama: Rules > Redirect Rules, `www.kaumtepi.work/*` ke `https://kaumtepi.work/${1}` (301).
+6. Tes: buka situs, lalu `curl -H "Accept: text/markdown" https://kaumtepi.work/` harus mengembalikan Markdown.
+7. Daftarkan ke Google Search Console dan kirim `https://kaumtepi.work/sitemap.xml`.
+8. Cek skor di https://isitagentready.com/ dengan `kaumtepi.work`.
 
 Tes lokal: `npx wrangler pages dev public`.
 
-### Ganti domain
-
-Semua URL absolut memakai `https://kaumtepi.pages.dev`. Kalau nanti pakai domain sendiri:
-
-```sh
-grep -rl "kaumtepi.pages.dev" public functions | xargs sed -i 's#kaumtepi.pages.dev#domainkamu.id#g'
-```
-
-Lalu hitung ulang digest di `public/.well-known/agent-skills/index.json` kalau `SKILL.md` berubah:
+Kalau `SKILL.md` berubah, hitung ulang digest di `public/.well-known/agent-skills/index.json`:
 
 ```sh
 sha256sum public/.well-known/agent-skills/kaumtepi/SKILL.md

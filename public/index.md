@@ -1,7 +1,7 @@
 ---
 title: "Kaum Tepi: media budaya baca, dari tepi kami bermula"
 description: "Kaum Tepi (@kaumtepi) adalah media kecil tentang budaya baca di Indonesia."
-url: https://kaumtepi.pages.dev/
+url: https://kaumtepi.work/
 lang: id
 ---
 
@@ -76,7 +76,7 @@ Harga masih perkiraan dan bisa berubah saat rilis.
 
 ## Surat dari Tepi
 
-Satu surat sebulan, tidak lebih. Rangkuman catatan bulan ini, satu toko kecil yang layak didatangi, dan kabar pertama saat Drop 01 dibuka. Daftar lewat formulir di https://kaumtepi.pages.dev/#kabar.
+Satu surat sebulan, tidak lebih. Rangkuman catatan bulan ini, satu toko kecil yang layak didatangi, dan kabar pertama saat Drop 01 dibuka. Daftar lewat formulir di https://kaumtepi.work/#kabar.
 
 ## Yang sering ditanyakan
 

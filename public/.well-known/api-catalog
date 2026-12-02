@@ -1,15 +1,15 @@
 {
   "linkset": [
     {
-      "anchor": "https://kaumtepi.pages.dev/api/",
-      "service-desc": [{"href": "https://kaumtepi.pages.dev/openapi.json", "type": "application/openapi+json"}],
-      "service-doc": [{"href": "https://kaumtepi.pages.dev/llms.txt", "type": "text/plain"}],
-      "item": [{"href": "https://kaumtepi.pages.dev/api/site.json", "type": "application/json"}]
+      "anchor": "https://kaumtepi.work/api/",
+      "service-desc": [{"href": "https://kaumtepi.work/openapi.json", "type": "application/openapi+json"}],
+      "service-doc": [{"href": "https://kaumtepi.work/llms.txt", "type": "text/plain"}],
+      "item": [{"href": "https://kaumtepi.work/api/site.json", "type": "application/json"}]
     },
     {
-      "anchor": "https://kaumtepi.pages.dev/mcp",
-      "service-desc": [{"href": "https://kaumtepi.pages.dev/.well-known/mcp/server-card.json", "type": "application/json"}],
-      "service-doc": [{"href": "https://kaumtepi.pages.dev/.well-known/agent-skills/kaumtepi/SKILL.md", "type": "text/markdown"}]
+      "anchor": "https://kaumtepi.work/mcp",
+      "service-desc": [{"href": "https://kaumtepi.work/.well-known/mcp/server-card.json", "type": "application/json"}],
+      "service-doc": [{"href": "https://kaumtepi.work/.well-known/agent-skills/kaumtepi/SKILL.md", "type": "text/markdown"}]
     }
   ]
 }

@@ -1,7 +1,7 @@
 // Server MCP baca-saja (streamable HTTP, tanpa sesi, tanpa autentikasi).
 // Spesifikasi: https://modelcontextprotocol.io/specification
 const SUPPORTED = ["2025-11-25", "2025-06-18", "2025-03-26"];
-const SERVER_INFO = { name: "kaumtepi", title: "Kaum Tepi", version: "1.0.0", websiteUrl: "https://kaumtepi.pages.dev/" };
+const SERVER_INFO = { name: "kaumtepi", title: "Kaum Tepi", version: "1.0.0", websiteUrl: "https://kaumtepi.work/" };
 
 const CORS = {
   "Access-Control-Allow-Origin": "*",
